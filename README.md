@@ -4,12 +4,12 @@ A modern web application that converts speech to text using Google's Speech Reco
 
 ## Features
 
-- 🎤 **Real-time Audio Recording**: Record audio directly from your browser with optimized audio settings
-- 📁 **File Upload Support**: Upload various audio formats (WAV, MP3, M4A, FLAC, AAC, WebM)
-- 🌍 **Multi-language Support**: Supports 12+ languages including English, Spanish, French, German, Hindi, and more
-- ⚡ **Fast Processing**: Quick transcription using Google Speech Recognition
-- 🎨 **Modern UI**: Clean, responsive interface built with Next.js and Tailwind CSS
-- 🔧 **RESTful API**: Well-documented API endpoints for integration
+-  **Real-time Audio Recording**: Record audio directly from your browser with optimized audio settings
+-  **File Upload Support**: Upload various audio formats (WAV, MP3, M4A, FLAC, AAC, WebM)
+-  **Multi-language Support**: Supports 12+ languages including English, Spanish, French, German, Hindi, and more
+-  **Fast Processing**: Quick transcription using Google Speech Recognition
+-  **Modern UI**: Clean, responsive interface built with Next.js and Tailwind CSS
+-  **RESTful API**: Well-documented API endpoints for integration
 
 ## Tech Stack
 
@@ -208,18 +208,6 @@ cd frontend
 npm install
 npm run dev
 ```
-
-## Contributing
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit your changes (`git commit -m 'Add amazing feature'`)
-4. Push to the branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
-
-## License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
 
 ## Acknowledgments
 
